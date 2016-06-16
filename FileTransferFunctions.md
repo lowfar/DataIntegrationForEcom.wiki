@@ -21,8 +21,7 @@ Inserts a record in SQL Server Database table each time the Transfer Process is 
 * $FileSize (Decimal): Combined size of the files to be moved
 * $FileSource (String): File location to which the process is using as the source
 * $FileDestination (String): File destination to which the process will copy files from the source
-### Output
-Returns Stored Procedure OUTPUT parameter which represents the unique HistoryId
+* $Output (Int): Returns Stored Procedure OUTPUT parameter which represents the unique HistoryId
 
 ***
 # LogUpdateTransferEnd
