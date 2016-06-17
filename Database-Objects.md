@@ -13,8 +13,8 @@ Historic record, each time HIPS is run a row is created in this table. HistoryId
 ## Views
 ## Stored Procedures
 ### Monitoring.InsertHistory
-Executed at the **start** of each instance of **HIPS**. The stored procedure is called from PowerShell by the [FileTransferFunctions](https://github.com/lowfar/DataIntegrationForEcom/wiki/FileTransferFunctions.ps1) script.
+Executed at the **start** of each instance of **HIPS**. The stored procedure is called from PowerShell by the [FileTransferFunctions](https://github.com/lowfar/DataIntegrationForEcom/wiki/FileTransferFunctions.ps1) script. Returns an OUTPUT parameter which contains the HistoryId. The HistoryId is subsequently used in the PowerShell script.
 ### Monitoring.UpdateHistory
-Executed at the **end** of each instance of **HIPS**. The procedure updates the 
+Executed at the **end** of each instance of **HIPS**. The procedure updates the relevant row in the **Monitoring.History** table by using the HistoryId.
 
 
