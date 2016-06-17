@@ -3,7 +3,7 @@ The configuration file contains all the settings for a file transfer. A configur
 ## Format
 Well formatted XML file. The Root is `<Configuration>` with child elements `<TransferSettings>` and `<ProcessSettings>`. 
 ## Usage
-Use the file to define source and destination, set the ProcessId to use
+Use the file to define source and destination, set the [ProcessId](https://github.com/lowfar/DataIntegrationForEcom/wiki/Database-Objects) to use and location of the ROBOCOPY log file.
 
  
 
