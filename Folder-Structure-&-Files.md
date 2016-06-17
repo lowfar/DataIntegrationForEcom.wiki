@@ -1,5 +1,4 @@
-# Folder Structure
-Folder structure that contains files and scripts that are required to run the Hybris Integration Process (HIP). The components are saved on the D:\HIP\ drive. The following folders are required:
+Folder structure required to contain files and scripts that are required to run the Hybris Integration Process (HIP). The components are saved on the D:\HIP\ drive. The following folders are required:
 ## D:\HIP\Scripts
 Contains the PowerShell scripts.
 ## D:\HIP\Settings
