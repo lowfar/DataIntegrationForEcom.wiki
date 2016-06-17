@@ -15,6 +15,8 @@ Strips the Configuration File extracting property values.
 ## LogTransferProcess
 ### Synopsis
 Inserts a record in SQL Server Database table each time the Transfer Process is run by Executing a Stored Procedure.
+### Database Dependencies
+Monitoring Solution
 ### Parameters
 * $ProcessId (Int): ProcessId unique to a transfer process (source and destination)
 * $FileCount (Int): Number of files to be moved\copied by the process
