@@ -6,12 +6,12 @@ Matthew Haigh, DBA Team, IT Operations
 Step by step description of what the script does.
 * Define variables
 * Load [FileTransferFunctions.ps1](https://github.com/lowfar/DataIntegrationForEcom/wiki/FileTransferFunctions.ps1)
-* Get settings from configuration files by calling [GetConfigProperty]](https://github.com/lowfar/DataIntegrationForEcom/wiki/FileTransferFunctions.ps1)
+* Get settings from configuration files by calling [GetConfigProperty](https://github.com/lowfar/DataIntegrationForEcom/wiki/FileTransferFunctions.ps1)
  function
 * Set and format date time to be used as part of the log file name
 * Check if transfer is active, this is a setting in the configuration file
 * If active get information about the files to moved. Sets variables for number and size of files
-* Initiates monitoring process by calling the [LogTransferProcess]](https://github.com/lowfar/DataIntegrationForEcom/wiki/FileTransferFunctions.ps1)
+* Initiates monitoring process by calling the [LogTransferProcess](https://github.com/lowfar/DataIntegrationForEcom/wiki/FileTransferFunctions.ps1)
  function
 * Set variable for log file name
 * Runs ROBOCOPY
