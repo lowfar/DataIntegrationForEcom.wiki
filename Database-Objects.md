@@ -4,7 +4,7 @@ Microsoft SQL Server is used to provide top level monitoring of the Hybris Integ
 The **Mercury** database contains the objects required to facilitate the monitoring process and support any reporting\analysis requirements.
 ## Schemas
 ### Monitoring
-Contains objects related to the capturing transfer history, recording instances of HIPS.  
+Contains objects related to the capturing transfer history, recording each instance of HIPS being run.  
 ## Tables
 ### Monitoring.History
 Historic record, each time HIPS is run a row is created in this table. HistoryId is created each time HIPS is run, this uniquely identifies each instance of the process.
@@ -13,6 +13,6 @@ HIPS is comprised of many processes transfer particular files or files within a 
 ## Views
 ## Stored Procedures
 ### Monitoring.InsertHistory
-Executed at the start of each instance of HIPS. Usually this stored procedure is called from a PowerShell script ()
+Executed at the start of each instance of HIPS. Usually this stored procedure is called from a [PowerShell Script](https://github.com/lowfar/DataIntegrationForEcom/wiki/FileTransferFunctions.ps1) 
 
 
