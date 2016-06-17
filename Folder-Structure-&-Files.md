@@ -8,12 +8,13 @@ Contains the PowerShell scripts.
 
 ## D:\HIP\Settings
 Configuration files used by the PowerShell Scripts
-Configuration File: <TransferName>.config
+* Configuration File: <TransferName>.config
 
 ***
 
 ## D:\HIP\Logs
-ROBOCOPY Logfiles (.log)
+Log files created by ROBOCOPY
+* ROBOCOPY Logfiles (.log)
 
 ***
 
