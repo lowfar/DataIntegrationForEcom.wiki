@@ -3,9 +3,15 @@ Transfers files using ROBOCOPY. The script is a wrapper for ROBOCOPY. The wrappe
 # Author
 Matthew Haigh, DBA Team, IT Operations
 # Overview
-Step by step description of what the script does
-1. Set variables for configuration properties and those used in the creation of Log Files and values for monitoring
-2. Load FileTransferFunctions.ps1
-3. Call GetConfigProperty function to get Configuration file properties
-4. Check that transfer is active, if not terminate execution
+Step by step description of what the script does.
+* Define variables
+* Load FileTransferFunctions.ps1
+* Get settings from configuration files by calling GetConfigProperty function
+* Set and format date time to be used as part of the log file name
+* Check if transfer is active, this is a setting in the configuration file
+* If active get information about the files to moved. Sets variables for number and size of files
+* Initiates monitoring process by calling the LogTransferProcess function
+* Set variable for log file name
+* Runs ROBOCOPY
+* Updates monitoring history table by calling LogUpdateTransferEnd function  
 
