@@ -4,6 +4,7 @@ Folder structure that contains files and scripts that are required to run the Hy
 Contains the PowerShell scripts.
 ## D:\HIP\Settings
 Configuration files used by the PowerShell Scripts
+## D:\HIP\Logs
 ## 
 # Files
 * PowerShell: FileTransferFunctions.ps1
