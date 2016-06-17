@@ -5,6 +5,7 @@ Contains the PowerShell scripts.
 ## D:\HIP\Settings
 Configuration files used by the PowerShell Scripts
 ## D:\HIP\Logs
+ROBOCOPY Logfiles
 ## 
 # Files
 * PowerShell: FileTransferFunctions.ps1
