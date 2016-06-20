@@ -17,3 +17,9 @@ Step by step description of what the script does.
 * Runs ROBOCOPY
 * Updates monitoring history table by calling LogUpdateTransferEnd function  
 
+***
+
+# Parameters
+* $ConfigurationFile: Full path of the configuration file you want to use
+* $IsLocalCopyRequired: Do you want a copy of all the files to be transferred. Selecting 'Y' will run an addition ROBOCOPY command to copy the files before performing the transfer. A value of 'N' will mean no copy is taken. 
+
